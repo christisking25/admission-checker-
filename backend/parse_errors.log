@@ -1,0 +1,62 @@
+Parse errors log — 60 total
+============================================================
+[2025-26] row 73: uni='Brown University' prog=None dec='offer' avg=99.7
+[2025-26] row 192: uni='Carleton University' prog='Computer Science, Co-op (Artificial Intelligence and Machine Learning)' dec='offer' avg=None
+[2025-26] row 882: uni='McMaster University' prog='Engineering I (Co-op)' dec='offer' avg=None
+[2025-26] row 883: uni='McMaster University' prog='Engineering I (Co-op)' dec='offer' avg=None
+[2025-26] row 887: uni='McMaster University' prog='Engineering I (Co-op)' dec='offer' avg=None
+[2025-26] row 1201: uni='Ontario Tech University' prog='Marine Biology (Co-op)' dec='offer' avg=None
+[2025-26] row 1745: uni='Toronto Metropolitan University' prog='Accounting and Finance' dec='offer' avg=None
+[2025-26] row 1809: uni='Toronto Metropolitan University' prog='Chemical Engineering' dec='offer' avg=None
+[2025-26] row 1829: uni='Toronto Metropolitan University' prog='Public Health' dec='offer' avg=None
+[2025-26] row 2044: uni='University of British Columbia' prog='Applied Science' dec='offer' avg=None
+[2025-26] row 2156: uni='University of Alberta' prog='Mathematics' dec='offer' avg=None
+[2025-26] row 2263: uni='University of Toronto (St. George)' prog='Computer Science' dec='offer' avg=None
+[2025-26] row 2348: uni='University of Toronto (St. George)' prog='Industrial Engineering' dec='offer' avg=None
+[2025-26] row 2370: uni='University of Toronto (St. George)' prog='Engineering Science' dec='offer' avg=None
+[2025-26] row 2447: uni='University of Toronto (St. George)' prog='Life Sciences' dec='offer' avg=None
+[2025-26] row 2501: uni='University of Toronto (St. George)' prog='Mathematical & Physical Sciences' dec='offer' avg=None
+[2025-26] row 2574: uni='University of Ottawa' prog='Chemical Engineering' dec='offer' avg=None
+[2025-26] row 3015: uni='University of Waterloo' prog='Chemical Engineering' dec='offer' avg=None
+[2025-26] row 3016: uni='University of Waterloo' prog='Computer Science (Co-op)' dec='offer' avg=None
+[2025-26] row 3018: uni='University of Waterloo' prog='Computer Science (Co-op)' dec='offer' avg=None
+[2025-26] row 3036: uni='University of Waterloo' prog='Systems Design Engineering' dec='offer' avg=None
+[2025-26] row 3071: uni='University of Waterloo' prog='Geography and Aviation' dec='offer' avg=None
+[2025-26] row 3172: uni='University of Waterloo' prog='Mathematics (Co-op)' dec='offer' avg=None
+[2025-26] row 3846: uni='York University' prog='Commerce (Finance)' dec='offer' avg=None
+[2025-26] row 3928: uni='York University' prog='Nursing' dec='offer' avg=None
+[2025-26] row 3950: uni='York University' prog='Health Policy, Management, and Digital Health (BHS)' dec='offer' avg=None
+[2025-26] row 4081: uni='Western University' prog='Ivey AEO' dec='offer' avg=None
+[2025-26] row 4106: uni='z***Editing of this spreadsheet is not permitted, DO NOT request access to be an editor. To contribute please fill in the form:' prog=None dec=None avg=None
+[2025-26] row 4107: uni='University ***Editing of this spreadsheet is not permitted, DO NOT request access to be an editor. To contribute please fill in the form:' prog='Program name' dec=None avg=None
+[2025-26] row 4180: uni='Brown University' prog=None dec='offer' avg=99.7
+[2025-26] row 4299: uni='Carleton University' prog='Computer Science, Co-op (Artificial Intelligence and Machine Learning)' dec='offer' avg=None
+[2025-26] row 4989: uni='McMaster University' prog='Engineering I (Co-op)' dec='offer' avg=None
+[2025-26] row 4990: uni='McMaster University' prog='Engineering I (Co-op)' dec='offer' avg=None
+[2025-26] row 4994: uni='McMaster University' prog='Engineering I (Co-op)' dec='offer' avg=None
+[2025-26] row 5308: uni='Ontario Tech University' prog='Marine Biology (Co-op)' dec='offer' avg=None
+[2025-26] row 5852: uni='Toronto Metropolitan University' prog='Accounting and Finance' dec='offer' avg=None
+[2025-26] row 5916: uni='Toronto Metropolitan University' prog='Chemical Engineering' dec='offer' avg=None
+[2025-26] row 5936: uni='Toronto Metropolitan University' prog='Public Health' dec='offer' avg=None
+[2025-26] row 6151: uni='University of British Columbia' prog='Applied Science' dec='offer' avg=None
+[2025-26] row 6263: uni='University of Alberta' prog='Mathematics' dec='offer' avg=None
+[2025-26] row 6370: uni='University of Toronto (St. George)' prog='Computer Science' dec='offer' avg=None
+[2025-26] row 6455: uni='University of Toronto (St. George)' prog='Industrial Engineering' dec='offer' avg=None
+[2025-26] row 6477: uni='University of Toronto (St. George)' prog='Engineering Science' dec='offer' avg=None
+[2025-26] row 6554: uni='University of Toronto (St. George)' prog='Life Sciences' dec='offer' avg=None
+[2025-26] row 6608: uni='University of Toronto (St. George)' prog='Mathematical & Physical Sciences' dec='offer' avg=None
+[2025-26] row 6681: uni='University of Ottawa' prog='Chemical Engineering' dec='offer' avg=None
+[2025-26] row 7122: uni='University of Waterloo' prog='Chemical Engineering' dec='offer' avg=None
+[2025-26] row 7123: uni='University of Waterloo' prog='Computer Science (Co-op)' dec='offer' avg=None
+[2025-26] row 7125: uni='University of Waterloo' prog='Computer Science (Co-op)' dec='offer' avg=None
+[2025-26] row 7143: uni='University of Waterloo' prog='Systems Design Engineering' dec='offer' avg=None
+[2025-26] row 7178: uni='University of Waterloo' prog='Geography and Aviation' dec='offer' avg=None
+[2025-26] row 7279: uni='University of Waterloo' prog='Mathematics (Co-op)' dec='offer' avg=None
+[2025-26] row 7953: uni='York University' prog='Commerce (Finance)' dec='offer' avg=None
+[2025-26] row 8035: uni='York University' prog='Nursing' dec='offer' avg=None
+[2025-26] row 8057: uni='York University' prog='Health Policy, Management, and Digital Health (BHS)' dec='offer' avg=None
+[2025-26] row 8188: uni='Western University' prog='Ivey AEO' dec='offer' avg=None
+[2025-26] row 8213: uni='z***Editing of this spreadsheet is not permitted, DO NOT request access to be an editor. To contribute please fill in the form:' prog=None dec=None avg=None
+[2024-25] file error: [Errno 2] No such file or directory: '/Users/umo/Desktop/data (2024-2025).csv'
+[2023-24] file error: [Errno 2] No such file or directory: '/Users/umo/Desktop/Data (2023-2024).csv'
+[2022-23] PDF file error: [Errno 2] No such file or directory: '/Users/umo/Desktop/Date (2022-2023.pdf'
